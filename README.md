@@ -2,6 +2,10 @@
 
 一款专为 macOS（Apple Silicon / macOS 26 Liquid Glass）打造的极简原生菜单栏系统监控工具，零第三方依赖，纯 Swift + SwiftUI + AppKit 编写。
 
+<p align="center">
+  <img src="./Assets/preview.jpg" alt="MenuMonitor Liquid Glass 预览" width="420" />
+</p>
+
 ## 核心特性
 
 - **macOS 26 原生 Liquid Glass 界面**：基于 SwiftUI 原生 `GlassEffectContainer` 与 `.glassEffect(.regular)`，自适应系统浅色/深色模式，搭配高光折射边、滚轮数字动效与平滑 `catmullRom` 实时曲线。
